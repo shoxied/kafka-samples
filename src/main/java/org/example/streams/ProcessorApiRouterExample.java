@@ -1,5 +1,5 @@
 
-package org.example;
+package org.example.streams;
 
 import org.apache.kafka.clients.admin.AdminClient;
 import org.apache.kafka.clients.admin.NewTopic;
@@ -17,7 +17,6 @@ import org.apache.kafka.streams.processor.api.Record;
 
 import java.util.Arrays;
 import java.util.Properties;
-import java.util.concurrent.CountDownLatch;
 
 public class ProcessorApiRouterExample {
     private static final String BOOTSTRAP_SERVERS = "localhost:9094";

@@ -1,4 +1,4 @@
-package org.example;
+package org.example.base;
 
 import org.apache.kafka.clients.admin.Admin;
 import org.apache.kafka.clients.admin.NewTopic;
